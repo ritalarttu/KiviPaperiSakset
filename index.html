@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kivi, Paperi, Sakset</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Kivi, Paperi, Sakset</h1>
+        
+        <div class="game-area">
+            <div class="choices">
+                <button class="choice-btn" data-choice="kivi">
+                    <span class="choice-name">Kivi</span>
+                </button>
+                <button class="choice-btn" data-choice="paperi">
+                    <span class="choice-name">Paperi</span>
+                </button>
+                <button class="choice-btn" data-choice="sakset">
+                    <span class="choice-name">Sakset</span>
+                </button>
+            </div>
+
+            <div class="results">
+                <div class="score-board">
+                    <div class="score-item">
+                        <h3>Pelaaja</h3>
+                        <p id="player-score">0</p>
+                    </div>
+                    <div class="score-item">
+                        <h3>Tietokone</h3>
+                        <p id="computer-score">0</p>
+                    </div>
+                </div>
+
+                <div class="round-result">
+                    <p id="result-text">Valitse kivi, paperi tai sakset!</p>
+                    <div class="choices-display">
+                        <div class="choice-display">
+                            <p>Sinä valitsit:</p>
+                            <p id="player-choice">-</p>
+                        </div>
+                        <div class="choice-display">
+                            <p>Tietokone valitsi:</p>
+                            <p id="computer-choice">-</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="reset-btn" class="reset-btn">Nollaa peli</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
