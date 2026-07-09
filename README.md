@@ -37,3 +37,7 @@ Vaikka peli perustuu osittain sattumaan, strategisia elementtejä on olemassa:
 ## Tasapelit
 
 Kun molemmat pelaajat tekevät saman valinnan, peli päätetään tasapeliksi ja yleensä pelataan uusi kierros.
+
+## Projektin tekijä
+
+Tämä projekti on tehty täysin tekoälyä (GitHub Copilot) promptaamalla. Koko sovellus, mukaan lukien HTML, CSS, JavaScript ja tämä dokumentaatio, on luotu tekoälyn avulla käyttäjän ohjauksella ja muokkauksella.
