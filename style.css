@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -15,17 +15,18 @@ body {
 }
 
 .container {
-    background: white;
+    background: #353535;
     border-radius: 20px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 30px rgba(76, 175, 80, 0.15);
     padding: 40px;
     max-width: 600px;
     width: 100%;
+    border: 2px solid #4caf50;
 }
 
 h1 {
     text-align: center;
-    color: #333;
+    color: #ffffff;
     margin-bottom: 40px;
     font-size: 2.5em;
 }
@@ -47,9 +48,9 @@ h1 {
     padding: 20px 30px;
     font-size: 1.1em;
     font-weight: bold;
-    border: 3px solid #667eea;
-    background: white;
-    color: #667eea;
+    border: 3px solid #4caf50;
+    background: #404040;
+    color: #ffffff;
     border-radius: 10px;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -57,10 +58,10 @@ h1 {
 }
 
 .choice-btn:hover {
-    background: #667eea;
+    background: #666666;
     color: white;
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
 }
 
 .choice-btn:active {
@@ -69,10 +70,11 @@ h1 {
 
 .choice-name {
     display: block;
+    font-size: 2em;
 }
 
 .results {
-    background: #f8f9fa;
+    background: #3a3a3a;
     border-radius: 15px;
     padding: 30px;
 }
@@ -87,13 +89,13 @@ h1 {
 .score-item {
     text-align: center;
     padding: 15px;
-    background: white;
+    background: #2a2a2a;
     border-radius: 10px;
     flex: 1;
 }
 
 .score-item h3 {
-    color: #667eea;
+    color: #4caf50;
     margin-bottom: 10px;
     font-size: 1.1em;
 }
@@ -101,7 +103,7 @@ h1 {
 .score-item p {
     font-size: 2em;
     font-weight: bold;
-    color: #333;
+    color: #ffffff;
 }
 
 .round-result {
@@ -111,7 +113,7 @@ h1 {
 #result-text {
     font-size: 1.3em;
     font-weight: bold;
-    color: #764ba2;
+    color: #2e7d32;
     margin-bottom: 20px;
 }
 
@@ -123,7 +125,7 @@ h1 {
 }
 
 .choice-display {
-    background: white;
+    background: #2a2a2a;
     padding: 15px 20px;
     border-radius: 10px;
     flex: 1;
@@ -138,7 +140,7 @@ h1 {
 .choice-display p:last-child {
     font-size: 1.5em;
     font-weight: bold;
-    color: #667eea;
+    color: #4caf50;
 }
 
 .reset-btn {
@@ -147,7 +149,7 @@ h1 {
     padding: 15px 40px;
     font-size: 1em;
     font-weight: bold;
-    background: #764ba2;
+    background: #2e7d32;
     color: white;
     border: none;
     border-radius: 10px;
@@ -156,9 +158,9 @@ h1 {
 }
 
 .reset-btn:hover {
-    background: #667eea;
+    background: #4caf50;
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10px 20px rgba(76, 175, 80, 0.3);
 }
 
 .reset-btn:active {

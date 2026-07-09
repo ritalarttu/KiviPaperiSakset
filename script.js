@@ -12,9 +12,9 @@ let computerScore = 0;
 const choices = ['kivi', 'paperi', 'sakset'];
 
 const choiceTexts = {
-    kivi: 'Kivi',
-    paperi: 'Paperi',
-    sakset: 'Sakset'
+    kivi: '🪨',
+    paperi: '📄',
+    sakset: '✂️'
 };
 
 // Game logic
@@ -49,15 +49,15 @@ function playRound(playerChoice) {
     // Determine result text
     if (winner === 'tie') {
         resultText.textContent = 'Tasapeli!';
-        resultText.style.color = '#764ba2';
+        resultText.style.color = '#2e7d32';
     } else if (winner === 'player') {
         resultText.textContent = 'Voitit tämän kierroksen!';
-        resultText.style.color = '#28a745';
+        resultText.style.color = '#2e7d32';
         playerScore++;
         playerScoreDisplay.textContent = playerScore;
     } else {
         resultText.textContent = 'Tietokone voitti tämän kierroksen!';
-        resultText.style.color = '#dc3545';
+        resultText.style.color = '#d32f2f';
         computerScore++;
         computerScoreDisplay.textContent = computerScore;
     }
@@ -69,7 +69,7 @@ function resetGame() {
     playerScoreDisplay.textContent = '0';
     computerScoreDisplay.textContent = '0';
     resultText.textContent = 'Valitse kivi, paperi tai sakset!';
-    resultText.style.color = '#764ba2';
+    resultText.style.color = '#2e7d32';
     playerChoiceDisplay.textContent = '-';
     computerChoiceDisplay.textContent = '-';
 }
